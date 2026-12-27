@@ -1,0 +1,10 @@
+name: ara5730
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Personal Backup Planner — Local personal backup planner with goals, tasks, deadlines and on-device reminders (ARA 5730, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5730:
+    main: src/main.cr
