@@ -1,0 +1,33 @@
+{
+ "n": 5730,
+ "name": "Personal Backup Planner",
+ "function": "Local personal backup planner with goals, tasks, deadlines and on-device reminders",
+ "palette": "#70d6ff",
+ "layout": "archive",
+ "port": 57300,
+ "defaults": [
+  32.0,
+  8.0,
+  1.0,
+  7.0
+ ],
+ "result": [
+  24.0,
+  3.43,
+  15.0,
+  25.0
+ ],
+ "inputs": [
+  "Planned personal backup copies",
+  "Already done",
+  "Done per week",
+  "Weeks in the plan"
+ ],
+ "outputs": [
+  "Still to do",
+  "Needed per week",
+  "Projected by the deadline",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M28 44 a34 34 0 0 1 58-16 l8 8 M92 76 a34 34 0 0 1-58 16 l-8-8\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M94 22 v16 H78 M26 98 V82 h16\" fill=\"none\" stroke=\"#70d6ff\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><circle cx=\"60\" cy=\"60\" r=\"8\" fill=\"#70d6ff\"/></svg>"
+}
